@@ -7,7 +7,7 @@
   </a>
   &nbsp;
   <a href="https://x.com/kalyanbonddev" target="_blank">
-    <img src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/twitter.svg" alt="X" width="36" height="36"/>
+    <img src="https://cdn.simpleicons.org/x/000000" alt="X" width="36" height="36"/>
   </a>
   &nbsp;
   <a href="https://kalyan-chakravarthi-dev.github.io" target="_blank">
@@ -18,7 +18,6 @@
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40"/>
   </a>
 </p>
-
 ---
 
 ### 🚀 About Me
